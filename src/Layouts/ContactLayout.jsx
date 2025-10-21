@@ -1,5 +1,5 @@
-import Contact from "../pages/Contact";
-import { Outlet } from "react-router";
+import { Outlet } from "react-router-dom";
+import Contact from "@/pages/Contact";
 
 const ContactLayout = () => {
   return (

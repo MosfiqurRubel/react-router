@@ -1,5 +1,5 @@
-import logo from "../assets/logo.png";
-import { NavLink, useNavigate } from "react-router";
+import { NavLink, useNavigate } from "react-router-dom";
+import logo from "@/assets/logo.png";
 
 const Navbar = () => {
   const navigate = useNavigate();

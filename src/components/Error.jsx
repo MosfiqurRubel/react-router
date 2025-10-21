@@ -1,4 +1,4 @@
-import { useNavigate, useRouteError } from "react-router";
+import { useNavigate, useRouteError } from "react-router-dom";
 
 const Error = () => {
   const error = useRouteError();

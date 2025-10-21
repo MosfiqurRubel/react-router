@@ -3,19 +3,19 @@ import {
   createBrowserRouter,
   createRoutesFromElements,
   RouterProvider,
-} from "react-router";
-import RootLayout from "./Layouts/RootLayout";
-import Home from "./pages/Home";
-import Products from "./pages/Products";
-import About from "./pages/About";
-import ContactLayout from "./Layouts/ContactLayout";
-import ContactInfo from "./components/ContactInfo";
-import ContactForm from "./components/ContactForm";
-import NotFound from "./components/NotFound";
-import JobsLayout from "./Layouts/JobsLayout";
-import Jobs, { jobsLoader } from "./pages/Jobs";
-import JobDetails, { jobDetailsLoader } from "./components/JobDetails";
-import Error from "./components/Error";
+} from "react-router-dom";
+import RootLayout from "@/Layouts/RootLayout";
+import Home from "@/pages/Home";
+import Products from "@/pages/Products";
+import About from "@/pages/About";
+import ContactLayout from "@/Layouts/ContactLayout";
+import ContactInfo from "@/components/ContactInfo";
+import ContactForm from "@/components/ContactForm";
+import NotFound from "@/components/NotFound";
+import JobsLayout from "@/Layouts/JobsLayout";
+import Jobs, { jobsLoader } from "@/pages/Jobs";
+import JobDetails, { jobDetailsLoader } from "@/components/JobDetails";
+import Error from "@/components/Error";
 
 function App() {
   const router = createBrowserRouter(

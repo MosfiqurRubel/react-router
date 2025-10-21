@@ -1,4 +1,4 @@
-import { Link, useLoaderData } from "react-router";
+import { Link, useLoaderData } from "react-router-dom";
 
 const Jobs = () => {
   const jobsData = useLoaderData();
